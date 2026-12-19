@@ -41,7 +41,7 @@ a{color:#286b83;text-decoration:none}
 .author .role{display:block;font-size:11px;color:#333}
 .keywords{font-size:11px;line-height:1.8;margin-top:31px;text-align:left}
 .doi{font-size:11px;line-height:1.6;margin:48px 0 0;text-align:left;color:#222}
-.doi strong{font-weight:700}
+.doi strong{font-weight:700}\n.doi a{color:#286b83;text-decoration:underline;overflow-wrap:anywhere}\n.doi a:hover{color:#005238}
 .keywords strong{font-weight:700}
 .abstract{margin-top:32px}
 .abstract h3{font-size:12px;margin:0 0 13px;font-weight:700}
@@ -134,7 +134,11 @@ a{color:#286b83;text-decoration:none}
       <span class="role">e-mail: anacletaquintao16@gmail.com</span>
       <span class="role">Author</span>
      </div>
-     <div class="doi"><strong>DOI:</strong></div>
+     <div class="doi"><strong>DOI:</strong>
+      <a href="https://anacletarosario.github.io/doi.jrl/" target="_blank" rel="noopener noreferrer">
+       https://anacletarosario.github.io/doi.jrl/
+      </a>
+     </div>
      <div class="keywords"><strong>Keywords:</strong> Hipertensi; pola makan; diet DASH; literasi farmakoterapi; kepatuhan minum obat; stroke.</div>
      <div class="abstract">
       <h3>Abstrak</h3>
@@ -145,7 +149,7 @@ a{color:#286b83;text-decoration:none}
     </section>
     <aside class="article-side">
      <div class="cover-box"><img src="assets/cover-jurnal.png" alt="Sampul Jurnal Medika"></div>
-     <div class="pdf-box"><button class="pdf-button" onclick="openPDF()">▧ pdf</button></div>
+     <div class="pdf-box"><button class="pdf-button" type="button" onclick="openPDF()" aria-label="Buka file PDF jurnal">▧ PDF</button></div>
      <div class="meta"><label>Published</label>2026</div>
      <div class="meta"><label>Issue</label><a href="#">Vol. 5 No. 4 (2026)</a></div>
      <div class="meta"><label>Section</label>Articles</div>
@@ -171,7 +175,7 @@ a{color:#286b83;text-decoration:none}
  <div class="pdf-toolbar"><strong>Jurnal Medika: Medika — Vol. 5 No. 4 (2026)</strong>
   <div><a href="article.pdf" download="Jurnal-Medika-Vol-5-No-4-2026.pdf"><button>Download PDF</button></a> <button onclick="closePDF()">Tutup ✕</button></div>
  </div>
- <iframe class="pdf-viewer" id="pdfViewer" title="Dokumen PDF jurnal"></iframe>
+ <iframe class="pdf-viewer" id="pdfViewer" title="Dokumen PDF jurnal" loading="lazy"></iframe>
 </div>
 <script>
 function openPDF(){
