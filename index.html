@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jurnal Medika: Medika | Vol. 5 No. 4 (2026)</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#fff;color:#292929;font-family:Arial,Helvetica,sans-serif}
+body{font-size:12px}
+a{color:#286b83;text-decoration:none}
+.site-header{height:159px;background:#005b3b;position:relative;color:#fff}
+.account-links{position:absolute;right:9px;top:3px;font-size:9px;z-index:2}
+.account-links a{color:#fff;margin-left:15px}
+.header-brand{height:132px;display:flex;align-items:center;padding:19px 27px 7px 27px}
+.university-logo{width:116px;height:105px;object-fit:contain;flex:0 0 116px}
+.brand-title{flex:1;text-align:center;padding:0 12px 0 5px}
+.brand-title h1{font-size:37px;line-height:1.05;margin:0;color:#050505;font-weight:800;letter-spacing:.1px;white-space:nowrap}
+.brand-title p{font-size:17px;font-weight:700;color:#050505;margin:5px 0 0;white-space:nowrap}
+.brand-right{width:174px;text-align:center;align-self:center;padding-top:1px}
+.issn{font-size:15px;font-weight:800;color:#050505;white-space:nowrap}
+.open-access{font-size:18px;font-weight:700;color:#f2a12a;margin-top:12px;white-space:nowrap}
+.open-access .oa-mark{font-size:43px;line-height:0;vertical-align:-8px;margin:0 2px}
+.navbar{height:27px;display:flex;align-items:center;gap:25px;padding:0 11px;background:#005238;white-space:nowrap;overflow:hidden}
+.navbar a{font-size:11px;color:#fff}
+.navbar a:last-child{margin-left:auto}
+.page{width:100%;max-width:1200px;margin:0 auto}
+.layout{display:grid;grid-template-columns:minmax(0,645px) minmax(205px,230px);justify-content:space-between}
+.main-column{border-left:1px solid #ddd;border-right:1px solid #ddd;min-width:0}
+.breadcrumb{height:63px;padding:29px 21px 0;font-size:10px;color:#777;white-space:nowrap}
+.breadcrumb a{color:#286b83;margin:0 7px}
+.breadcrumb a:first-child{margin-left:0}
+.breadcrumb span{margin:0 7px}
+.article-heading{padding:6px 21px 21px;border-bottom:1px solid #d5d5d5}
+.article-heading h2{font-size:18px;line-height:1.28;margin:0;font-weight:700;color:#303030}
+.article-grid{display:grid;grid-template-columns:minmax(0,1fr) 226px}
+.article-info{padding:24px 21px 35px;min-width:0}
+.author{margin:0 0 12px}
+.author strong{display:block;font-size:12px;font-weight:700;margin-bottom:6px}
+.author .affiliation{display:block;font-size:10px;color:#777;line-height:1.45;margin-bottom:6px}
+.author .role{display:block;font-size:11px;color:#333}
+.keywords{font-size:11px;line-height:1.8;margin-top:31px;text-align:left}
+.doi{font-size:11px;line-height:1.6;margin:48px 0 0;text-align:left;color:#222}
+.doi strong{font-weight:700}
+.keywords strong{font-weight:700}
+.abstract{margin-top:32px}
+.abstract h3{font-size:12px;margin:0 0 13px;font-weight:700}
+.abstract p{font-size:11px;line-height:1.75;text-align:justify;margin:0 0 20px}
+.article-side{border-left:1px solid #d5d5d5;min-width:0}
+.cover-box{height:310px;padding:14px 14px 17px;border-bottom:1px solid #ddd;display:flex;align-items:flex-start;justify-content:center}
+.cover-box img{display:block;width:100%;height:276px;object-fit:fill}
+.pdf-box{height:52px;padding:15px;border-bottom:1px solid #ddd}
+.pdf-button{display:inline-block;border:1px solid #28788e;border-radius:1px;background:#fff;color:#286f83;padding:6px 10px;font-size:10px;cursor:pointer}
+.pdf-button:hover{background:#edf6f8}
+.meta{padding:14px 15px;border-bottom:1px solid #ddd;font-size:10px;line-height:1.7}
+.meta label{display:block;color:#888;margin-bottom:3px}
+.right-sidebar{padding:47px 20px 25px;min-width:0}
+.sinta-image{display:block;width:100%;height:auto;object-fit:contain;margin:0 auto 38px}
+.template-image{display:block;width:100%;height:auto;object-fit:contain;margin:0 auto 42px}
+.certificate-title{font-size:11px;color:#777;font-weight:700;margin:0 0 9px}
+.certificate-image{display:block;width:100%;height:auto;object-fit:contain}
+.submit-button{display:block;width:185px;height:185px;border-radius:50%;margin:27px auto;background:radial-gradient(circle at 35% 27%,#c2ff46 0,#8be20d 48%,#54b900 100%);border:7px solid #4eae00;box-shadow:0 2px 7px #aaa;color:#080808;text-align:center;line-height:171px;font-size:35px}
+.side-menu{margin-top:20px;background:#111;color:#fff;text-align:center;padding:8px;font-size:10px;font-weight:bold}
+.side-menu a{display:block;background:#fff;color:#222;padding:7px;margin-top:3px;font-size:10px}
+.pdf-modal{display:none;position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.88);padding:16px}
+.pdf-modal.active{display:flex;flex-direction:column}
+.pdf-toolbar{height:48px;flex:0 0 48px;background:#064b36;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 15px;gap:10px}
+.pdf-toolbar button{border:0;border-radius:2px;background:#fff;color:#222;padding:8px 12px;cursor:pointer}
+.pdf-viewer{width:100%;flex:1;border:0;background:#fff}
+@media(max-width:760px){
+ .site-header{height:auto}
+ .header-brand{height:auto;min-height:115px;padding:20px 12px 12px}
+ .university-logo{width:75px;height:75px;flex-basis:75px}
+ .brand-title h1{font-size:clamp(17px,4vw,27px);white-space:normal}
+ .brand-title p{font-size:11px;white-space:normal}
+ .brand-right{width:120px}
+ .issn{font-size:10px}
+ .open-access{font-size:12px;margin-top:8px}
+ .open-access .oa-mark{font-size:28px}
+ .navbar{gap:17px;overflow-x:auto}
+ .layout{display:block}
+ .right-sidebar{padding:25px 22px;max-width:330px;margin:auto}
+ .article-grid{grid-template-columns:minmax(0,1fr) 190px}
+}
+@media(max-width:520px){
+ .header-brand{flex-wrap:wrap;justify-content:center}
+ .university-logo{width:65px;height:65px;flex-basis:65px}
+ .brand-title{flex:1}
+ .brand-right{width:100%;display:flex;justify-content:center;gap:20px;align-items:center}
+ .open-access{margin:0}
+ .article-grid{display:flex;flex-direction:column}
+ .article-side{border-left:0;border-top:1px solid #ddd}
+ .cover-box{height:300px}
+ .cover-box img{width:auto;max-width:100%;height:270px;object-fit:contain}
+ .article-heading h2{font-size:17px}
+ .breadcrumb{overflow:hidden}
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="account-links"><a href="#">Register</a><a href="#">Login</a></div>
+  <div class="header-brand">
+    <img class="university-logo" src="assets/logo-universitas.png" alt="Logo Universitas Pahlawan">
+    <div class="brand-title">
+      <h1>Jurnal Medika: Medika</h1>
+      <p>Universitas Pahlawan Tuanku Tambusai</p>
+    </div>
+    <div class="brand-right">
+      <div class="issn">E-ISSN : 2985-7295</div>
+      <div class="open-access">OPEN <span class="oa-mark">◉</span> ACCESS</div>
+    </div>
+  </div>
+  <nav class="navbar">
+    <a href="https://jmedika.com/index.php/medika/index">Home</a><a href="#">Register</a><a href="#">Login</a>
+    <a href="#">Submissions⌄</a><a href="#">Current</a><a href="#">Archives</a>
+    <a href="#">Announcements</a><a href="#">Contact</a><a href="#">About⌄</a>
+    <a href="#">⌕ Search</a>
+  </nav>
+</header>
+
+<div class="page">
+ <div class="layout">
+  <main class="main-column">
+   <div class="breadcrumb"><a href="#">Home</a> / <a href="#">Archives</a> / <a href="#">Vol. 5 No. 4 (2026)</a> / Articles</div>
+   <section class="article-heading">
+    <h2>Analisis Hubungan Optimalisasi Pola Makan dan Literasi Farmakoterapi untuk Reduksi Risiko Stroke pada Pasien Hipertensi</h2>
+   </section>
+   <div class="article-grid">
+    <section class="article-info">
+     <div class="author">
+      <strong>Anacleta Do Rosario Quintao</strong>
+      <span class="affiliation">Master of Nursing Study Program, Postgraduate Program, Ngudi Waluyo University, Semarang, Indonesia</span>
+      <span class="role">e-mail: anacletaquintao16@gmail.com</span>
+      <span class="role">Author</span>
+     </div>
+     <div class="doi"><strong>DOI:</strong></div>
+     <div class="keywords"><strong>Keywords:</strong> Hipertensi; pola makan; diet DASH; literasi farmakoterapi; kepatuhan minum obat; stroke.</div>
+     <div class="abstract">
+      <h3>Abstrak</h3>
+      <p>Latar Belakang: Hipertensi merupakan faktor risiko utama terjadinya stroke sehingga membutuhkan pengelolaan secara berkelanjutan melalui pengaturan pola makan dan kepatuhan penggunaan obat antihipertensi. Tujuan: Penelitian ini bertujuan untuk menganalisis hubungan optimalisasi pola makan dan literasi farmakoterapi dalam upaya reduksi risiko stroke pada pasien hipertensi. Metode: Penelitian ini menggunakan metode systematic literature review dengan menelaah 15 artikel ilmiah yang diperoleh melalui Google Scholar, PubMed, SINTA, Garuda, dan laman resmi penerbit jurnal. Seleksi artikel dilakukan melalui tahapan identifikasi, screening, eligibility, dan included berdasarkan pedoman PRISMA 2020. Data dianalisis menggunakan sintesis naratif dengan mengelompokkan temuan berdasarkan pola makan, literasi farmakoterapi, kepatuhan pengobatan, dan risiko stroke. Hasil: Hasil telaah menunjukkan bahwa penerapan diet DASH, pembatasan natrium, edukasi gizi, serta peningkatan literasi farmakoterapi berperan dalam mendukung pengendalian tekanan darah dan kepatuhan minum obat. Literasi kesehatan dan pengetahuan pasien juga menunjukkan hubungan positif dengan kepatuhan pengobatan, sedangkan kepatuhan terapi menjadi aspek penting dalam pengendalian hipertensi dan pencegahan komplikasi stroke. Kesimpulan: Optimalisasi pola makan dan peningkatan literasi farmakoterapi merupakan pendekatan yang saling melengkapi dalam pengelolaan hipertensi untuk membantu mengendalikan tekanan darah, meningkatkan kepatuhan pengobatan, dan mereduksi risiko stroke.</p>
+      <h3>Abstract</h3>
+      <p>Background: Hypertension is a major risk factor for stroke, requiring continuous management through dietary adjustments and adherence to antihypertensive medication use. Objective: This study aims to analyze the relationship between dietary optimization and pharmacotherapy literacy in efforts to reduce the risk of stroke in hypertensive patients. Methods: This study used a systematic literature review method by reviewing 15 scientific articles obtained through Google Scholar, PubMed, SINTA, Garuda, and the official pages of journal publishers. Article selection was carried out through the stages of identification, screening, eligibility, and inclusion based on the PRISMA 2020 guidelines. Data were analyzed using narrative synthesis by grouping findings based on dietary patterns, pharmacotherapy literacy, medication adherence, and stroke risk. Results: The results of the review indicate that the implementation of the DASH diet, sodium restriction, nutrition education, and improving pharmacotherapy literacy play a role in supporting blood pressure control and medication adherence. Health literacy and patient knowledge also showed a positive relationship with medication adherence, while adherence to therapy is a crucial aspect in controlling hypertension and preventing stroke complications. Conclusion: Optimizing diet and improving pharmacotherapy literacy are complementary approaches in hypertension management to help control blood pressure, improve medication adherence, and reduce the risk of stroke.</p>
+     </div>
+    </section>
+    <aside class="article-side">
+     <div class="cover-box"><img src="assets/cover-jurnal.png" alt="Sampul Jurnal Medika"></div>
+     <div class="pdf-box"><button class="pdf-button" onclick="openPDF()">▧ pdf</button></div>
+     <div class="meta"><label>Published</label>2026</div>
+     <div class="meta"><label>Issue</label><a href="#">Vol. 5 No. 4 (2026)</a></div>
+     <div class="meta"><label>Section</label>Articles</div>
+     <div class="meta"><label>ISSN</label>2985-7295 (E-ISSN)</div>
+     <div class="meta"><label>License</label>Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).</div>
+    </aside>
+   </div>
+  </main>
+  <aside class="right-sidebar">
+   <img class="sinta-image" src="assets/sinta-logo.png" alt="Logo SINTA">
+   <a href="https://docs.google.com/document/d/12Fi2VbcjLMl56K83IYuRrJwxZvYcLNon/edit?pli=1" target="_blank" rel="noopener noreferrer" aria-label="Buka Journal Template"><img class="template-image" src="assets/journal-template.png" alt="Journal Template"></a>
+   <div class="certificate-title">sinta 4 sertifikat</div>
+   <img class="certificate-image" src="assets/sertifikat-sinta.png" alt="Sertifikat SINTA">
+   <a class="submit-button" href="#" onclick="return false">Submit</a>
+   <div class="side-menu">MAIN MENU
+    <a href="#">Editorial Team</a><a href="#">Reviewers</a><a href="#">Peer Review Process</a><a href="#">Publication Ethics</a><a href="#">Author Guidelines</a>
+   </div>
+  </aside>
+ </div>
+</div>
+
+<div class="pdf-modal" id="pdfModal">
+ <div class="pdf-toolbar"><strong>Jurnal Medika: Medika — Vol. 5 No. 4 (2026)</strong>
+  <div><a href="article.pdf" download="Jurnal-Medika-Vol-5-No-4-2026.pdf"><button>Download PDF</button></a> <button onclick="closePDF()">Tutup ✕</button></div>
+ </div>
+ <iframe class="pdf-viewer" id="pdfViewer" title="Dokumen PDF jurnal"></iframe>
+</div>
+<script>
+function openPDF(){
+ document.getElementById('pdfViewer').src='article.pdf#toolbar=1&navpanes=0';
+ document.getElementById('pdfModal').classList.add('active');
+ document.body.style.overflow='hidden';
+}
+function closePDF(){
+ document.getElementById('pdfModal').classList.remove('active');
+ document.getElementById('pdfViewer').src='';
+ document.body.style.overflow='auto';
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closePDF();});
+document.getElementById('pdfModal').addEventListener('click',function(e){if(e.target===this)closePDF();});
+</script>
+</body>
+</html>
